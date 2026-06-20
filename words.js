@@ -26,5 +26,9 @@ dataCallback([
   {"ko": "1인 방송", "en": "one-person broadcasting", "zh": "个人直播", "vi": "phát sóng một người", "mn": "ганцаарчилсан нэвтрүүлэг", "ru": "индивидуальное вещание"},
   {"ko": "상하다", "en": "to go bad", "zh": "坏掉", "vi": "bị hỏng", "mn": "муудах", "ru": "портиться"},
   {"ko": "오히려", "en": "rather", "zh": "反而", "vi": "ngược lại", "mn": "харин", "ru": "наоборот"},
-  {"ko": "실천하다", "en": "to put something in action", "zh": "实践", "vi": "thực hành", "mn": "хэрэгжүүлэх", "ru": "претворять в жизнь"}
+  {"ko": "실천하다", "en": "to put something in action", "zh": "实践", "vi": "thực hành", "mn": "хэрэгжүүлэх", "ru": "претворять в жизнь"},
+  {"ko": "신입 사원", "en": "new employee", "zh": "新职员", "vi": "nhân viên mới", "mn": "шинэ ажилтан", "ru": "новый сотрудник"},
+  {"ko": "축의금", "en": "congratulatory money", "zh": "礼金", "vi": "tiền mừng cưới", "mn": "хуримын бэлэг мөнгө", "ru": "поздравительные деньги"},
+  {"ko": "반하다", "en": "to fall for", "zh": "着迷", "vi": "phải lòng", "mn": "дурлах", "ru": "влюбляться"},
+  {"ko": "아침잠이 많다", "en": "to have a lot of morning sleep", "zh": "爱睡懒觉", "vi": "hay ngủ nướng buổi sáng", "mn": "өглөөний нойр ихтэй", "ru": "любить поспать утром"}
 ]);
